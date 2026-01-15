@@ -1,0 +1,98 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f4f6f8;
+}
+
+/* Header */
+header {
+    background: #1e88e5;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Map Section */
+.map-section {
+    margin: 20px;
+}
+
+#map {
+    position: relative;
+    height: 300px;
+    background: linear-gradient(#cfd8dc, #eceff1);
+    border-radius: 8px;
+    overflow: hidden;
+    cursor: crosshair;
+}
+
+.map-text {
+    text-align: center;
+    margin-top: 130px;
+    color: #555;
+}
+
+/* Marker */
+.marker {
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.low { background: green; }
+.medium { background: orange; }
+.heavy { background: red; }
+
+/* Form Section */
+.form-section {
+    background: white;
+    padding: 20px;
+    margin: 20px;
+    border-radius: 8px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+form input,
+form select,
+form textarea {
+    padding: 10px;
+    margin-bottom: 15px;
+}
+
+button {
+    padding: 12px;
+    background: #1e88e5;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+/* Feed */
+.feed-section {
+    margin: 20px;
+}
+
+.traffic-card {
+    background: white;
+    padding: 15px;
+    margin-bottom: 10px;
+    border-left: 6px solid #1e88e5;
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    background: #ddd;
+}

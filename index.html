@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Street Traffic Broadcaster</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🚦 Street Traffic Broadcaster</h1>
+    <p>Live Traffic Updates with Map View</p>
+</header>
+
+<!-- Map Section -->
+<section class="map-section">
+    <h2>Traffic Map (Mock Google Maps)</h2>
+    <div id="map">
+        <p class="map-text">Click anywhere on the map to place traffic marker</p>
+    </div>
+</section>
+
+<!-- Form Section -->
+<section class="form-section">
+    <h2>Broadcast Traffic Update</h2>
+
+    <form id="trafficForm">
+        <input type="text" id="location" placeholder="Street / Area Name" required>
+
+        <select id="level" required>
+            <option value="">Select Traffic Level</option>
+            <option value="Low">Low</option>
+            <option value="Medium">Medium</option>
+            <option value="Heavy">Heavy</option>
+        </select>
+
+        <textarea id="message" placeholder="Traffic message..." required></textarea>
+
+        <button type="submit">Broadcast</button>
+    </form>
+</section>
+
+<!-- Traffic Feed -->
+<section class="feed-section">
+    <h2>Live Traffic Feed</h2>
+    <div id="trafficFeed"></div>
+</section>
+
+<footer>
+    <p>© 2026 Street Traffic Broadcaster</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
